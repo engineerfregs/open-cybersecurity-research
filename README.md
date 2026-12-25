@@ -17,8 +17,6 @@ My interests include the evaluation of cloud security and detection controls, ex
 - **Access:** [Published paper (DOI)](https://doi.org/10.1109/ICoSCI66700.2026.11447750) · [University repository / open accepted manuscript](https://ub-ir.bolton.ac.uk/esploro/outputs/conferencePaper/The-impact-of-emerging-cloud-security/9958652108841).
 - **Related software:** [Detection Evidence Kit](https://github.com/engineerfregs/Open-Threat-Detection) is a later, independent alpha project in this research area. Its synthetic demonstration is not the original paper's experimental data or a reproduction of the paper.
 
-An earlier article with the same title, co-authored with Mansoor Ihsan, appeared in the December 2024 issue of the International Journal of Innovative Science and Research Technology ([DOI](https://doi.org/10.5281/zenodo.14598602) · [journal PDF](https://ijisrt.com/assets/upload/files/IJISRT24DEC1243.pdf)). It is a separate bibliographic record in the same research area; this index makes no claim that the two papers represent wholly separate experiments.
-
 ### Emotionally Adaptive AI Companions for Supporting Routine Management in Autistic Adolescents (2026)
 
 - **Venue:** IEEE 2nd International Conference on Cognitive Computing in Engineering, Communications, Sciences and Biomedical Health Informatics (IC3ECSBHI 2026), pp. 795–800.
